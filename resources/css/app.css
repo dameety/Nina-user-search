@@ -5,4 +5,10 @@
 
 @theme inline {
     --font-sans: Instrument Sans, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-heading: Manrope, ui-sans-serif, system-ui, sans-serif;
+    --color-nina-secondary: #F9F7FF;
+    --color-nina-primary: #6722EC;
+    --color-btn-primary: #17244b;
+    --color-main: #17244b;
+    --color-btn-hover: #5D18EB;
 }
