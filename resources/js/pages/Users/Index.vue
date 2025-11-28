@@ -2,10 +2,11 @@
     import { Head, Link } from '@inertiajs/vue3';
     import Layout from '@/pages/Layout.vue';
     import Pagination from '@/Shared/Pagination.vue';
-    import { router } from '@inertiajs/vue3';
+    import UserSearch from '@/components/UserSearch.vue';
+    import { router } from '@inertiajs/vue3'
 
     defineProps({
-        users: Object
+        users: Object,
     });
 </script>
 
@@ -16,19 +17,18 @@
         <div class="min-h-screen py-8">
             <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div class="mb-8">
-                    <div class="flex items-center justify-between">
-                        <div>
-                            <h1 class="text-2xl text-main font-bold font-heading">Users</h1>
-                        </div>
-                        <div class="flex gap-3">
-                            <Link
-                                :href="route('users.create')"
+                    <h1 class="text-2xl text-main font-bold font-heading">Users</h1>
+                </div>
+
+                <div class="flex justify-between items-center mb-4">
+                    <UserSearch />
+
+                    <Link
+                        :href="route('users.create')"
                                 class="inline-flex items-center rounded-full bg-btn-primary px-6 py-2 text-sm font-medium text-white hover:bg-btn-hover underline"
-                            >
-                                Create User +
-                            </Link>
-                        </div>
-                    </div>
+                    >
+                        Create User +
+                    </Link>
                 </div>
 
                 <div class="overflow-hidden rounded-lg bg-white shadow">

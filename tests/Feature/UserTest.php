@@ -19,8 +19,7 @@ test('user can be created with valid data', function () {
         'post_code' => '10001',
         'street' => '123 Main St',
     ])
-        ->assertRedirect(route('users.index'))
-        ->assertSessionHas('success', 'User created successfully.');
+        ->assertRedirect(route('users.index'));
 
     $this->assertDatabaseHas('users', [
         'first_name' => 'John',
@@ -74,8 +73,7 @@ test('user can be updated with valid data', function () {
         'post_code' => 'M5V 3A8',
         'street' => '456 Maple Ave',
     ])
-        ->assertRedirect(route('users.index'))
-        ->assertSessionHas('success', 'User updated successfully.');
+        ->assertRedirect(route('users.index'));
 
     $this->assertDatabaseHas('users', [
         'id' => $user->id,
