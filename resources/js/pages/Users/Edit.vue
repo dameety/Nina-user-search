@@ -2,6 +2,7 @@
     import { Head, Link, useForm } from '@inertiajs/vue3';
     import Layout from '@/pages/Layout.vue';
     import UserForm from '@/components/UserForm.vue';
+    import { toast } from 'vue-sonner';
 
     const props = defineProps({
         user: Object
@@ -19,8 +20,11 @@
 
     const submit = () => {
         form.put(route('users.update', props.user.id), {
-            preserveScroll: true,
-        });
+            onSuccess: () => {
+                form.reset();
+                toast.success('User updated successfully.');
+            }
+        })
     };
 </script>
 
@@ -40,9 +44,12 @@
                         </div>
                         <Link
                             :href="route('users.index')"
-                            class="rounded-lg bg-white px-4 py-2 text-sm font-medium text-gray-700 ring-1 ring-gray-300 hover:bg-gray-50"
+                            class="flex items-center rounded-full bg-white px-5 py-2 text-sm text-gray-700 ring-1 ring-gray-300 hover:bg-btn-primary hover:text-white"
                         >
-                            ← Back to Users
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 mr-2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 15.75 3 12m0 0 3.75-3.75M3 12h18" />
+                            </svg>
+                            Back
                         </Link>
                     </div>
                 </div>

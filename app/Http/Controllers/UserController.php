@@ -50,7 +50,7 @@ class UserController extends Controller
                 ]);
             });
 
-            return to_route('users.index')->with('success', 'User created successfully.');
+            return to_route('users.index');
         } catch (\Exception $e) {
             return back()->withErrors(['error' => $e->getMessage()]);
         }
@@ -85,7 +85,7 @@ class UserController extends Controller
                 ]);
             });
 
-            return to_route('users.index')->with('success', 'User updated successfully.');
+            return to_route('users.index');
         } catch (\Exception $e) {
             return back()->withErrors(['error' => $e->getMessage()]);
         }

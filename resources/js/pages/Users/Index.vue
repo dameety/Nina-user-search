@@ -2,7 +2,7 @@
     import { Head, Link } from '@inertiajs/vue3';
     import Layout from '@/pages/Layout.vue';
     import Pagination from '@/Shared/Pagination.vue';
-    import { router } from '@inertiajs/vue3'
+    import { router } from '@inertiajs/vue3';
 
     defineProps({
         users: Object
