@@ -156,7 +156,7 @@
                     </div>
 
                     <div v-if="user.address" class="text-xs text-gray-600 mt-1">
-                        <span v-html="user.highlights?.address_street || user.address.address_street"></span> |
+                        <span v-html="user.highlights?.address_street || user.address.street"></span> |
                         <span v-html="user.highlights?.address_city || user.address.city"></span>
                     </div>
                 </div>
