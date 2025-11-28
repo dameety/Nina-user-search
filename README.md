@@ -51,22 +51,17 @@ php artisan key:generate
 sail artisan migrate
 ```
 
-### 7. Seed Database 
+### 7. Seed Database and import to Typesense
 
-This will create 1,000,000 users with addresses 
+This will create 1,000,000 users with addresses and import to typesense once the seeding is done. This happens in batches of 5000
 
 ```bash
-# Run the seeder (creates users and queues indexing jobs)
-sail artisan db:seed --class=UserSeeder
-
 # Process the indexing queue
 sail artisan queue:work
 
-# Import the data into typesense
-sail artisan scout:import "App\Models\User"
+# Run the seeder (creates users and queues indexing jobs)
+sail artisan db:seed --class=UserSeeder
 ```
-
-**Note**: The seeder creates users in batches of 5,000.
 
 ### 8. Build Frontend Assets
 
@@ -84,4 +79,4 @@ npm run build
 
 Visit `http://localhost` in your browser.
 
-Ensure the queue is running while using the app so that changes to the users data can synced with typesense.
+Ensure the queue is running while using the app so that changes made to the users data can synced to Typesense.
