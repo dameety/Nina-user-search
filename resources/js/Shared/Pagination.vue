@@ -13,7 +13,7 @@
             <Link
                 v-if="prevPageUrl"
                 :href="prevPageUrl"
-                class="inline-flex items-center rounded-l-full border border-gray-300 bg-white px-6 py-2 text-sm text-gray-700 hover:bg-btn-primary hover:text-white"
+                class="inline-flex items-center rounded-l-full border border-gray-300 bg-white px-6 py-2 text-sm text-gray-700 hover:bg-rurikon-blue hover:text-white"
             >
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 mr-2">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 15.75 3 12m0 0 3.75-3.75M3 12h18" />
@@ -24,7 +24,7 @@
                 v-if="nextPageUrl"
                 :href="nextPageUrl"
                 :class="[
-                    'inline-flex items-center border border-gray-300 bg-white px-6 py-2 text-sm text-gray-700 hover:bg-btn-primary hover:text-white',
+                    'inline-flex items-center border border-gray-300 bg-white px-6 py-2 text-sm text-gray-700 hover:bg-rurikon-blue hover:text-white',
                     prevPageUrl ? 'rounded-r-full border-l-0' : 'rounded-full'
                 ]"
             >

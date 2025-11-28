@@ -25,7 +25,7 @@
 
                     <Link
                         :href="route('users.create')"
-                                class="inline-flex items-center rounded-full bg-btn-primary px-6 py-2 text-sm font-medium text-white hover:bg-btn-hover underline"
+                                class="inline-flex items-center rounded-full bg-rurikon-blue px-6 py-2 text-sm font-medium text-white hover:bg-purple-blue"
                     >
                         Create User +
                     </Link>

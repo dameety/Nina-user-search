@@ -98,7 +98,7 @@
                 <button
                     @click="clearSearch"
                     type="button"
-                    class="text-btn-primary hover:text-btn-hover focus:outline-none cursor-pointer flex items-center"
+                    class="text-rurikon-blue hover:text-purple-blue focus:outline-none cursor-pointer flex items-center"
                 >
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
@@ -129,7 +129,7 @@
                             :class="[
                                 'px-3 py-1 text-xs rounded-full transition-colors',
                                 selectedCountry === country.value
-                                    ? 'bg-btn-primary text-white'
+                                    ? 'bg-rurikon-blue text-white'
                                     : 'bg-white border border-gray-300 text-gray-700 hover:bg-gray-100'
                             ]"
                         >

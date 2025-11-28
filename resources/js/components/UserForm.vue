@@ -27,7 +27,7 @@
                         type="text"
                         id="first_name"
                         v-model="form.first_name"
-                        class="mt-1 block w-full text-sm text-gray-700 rounded-md border border-gray-300 px-3 py-3 focus:border-btn-primary focus:ring-1 focus:ring-btn-primary focus:outline-none"
+                        class="mt-1 block w-full text-sm text-gray-700 rounded-md border border-gray-300 px-3 py-3 focus:border-rurikon-blue focus:ring-1 focus:ring-rurikon-blue focus:outline-none"
                         required
                     />
                     <div v-if="form.errors.first_name" class="mt-1 text-sm text-red-600">
@@ -43,7 +43,7 @@
                         type="text"
                         id="last_name"
                         v-model="form.last_name"
-                        class="mt-1 block w-full text-sm text-gray-700 rounded-md border border-gray-300 px-3 py-3 focus:border-btn-primary focus:ring-1 focus:ring-btn-primary focus:outline-none"
+                        class="mt-1 block w-full text-sm text-gray-700 rounded-md border border-gray-300 px-3 py-3 focus:border-rurikon-blue focus:ring-1 focus:ring-rurikon-blue focus:outline-none"
                         required
                     />
                     <div v-if="form.errors.last_name" class="mt-1 text-sm text-red-600">
@@ -59,7 +59,7 @@
                         type="email"
                         id="email"
                         v-model="form.email"
-                        class="mt-1 block w-full text-sm text-gray-700 rounded-md border border-gray-300 px-3 py-3 focus:border-btn-primary focus:ring-1 focus:ring-btn-primary focus:outline-none"
+                        class="mt-1 block w-full text-sm text-gray-700 rounded-md border border-gray-300 px-3 py-3 focus:border-rurikon-blue focus:ring-1 focus:ring-rurikon-blue focus:outline-none"
                         required
                     />
                     <div v-if="form.errors.email" class="mt-1 text-sm text-red-600">
@@ -78,7 +78,7 @@
                     type="text"
                     id="street"
                     v-model="form.street"
-                    class="mt-1 block w-full text-sm text-gray-700 rounded-md border border-gray-300 px-3 py-3 focus:border-btn-primary focus:ring-1 focus:ring-btn-primary focus:outline-none"
+                    class="mt-1 block w-full text-sm text-gray-700 rounded-md border border-gray-300 px-3 py-3 focus:border-rurikon-blue focus:ring-1 focus:ring-rurikon-blue focus:outline-none"
                     required
                 />
                 <div v-if="form.errors.street" class="mt-1 text-sm text-red-600">
@@ -94,7 +94,7 @@
                     type="text"
                     id="country"
                     v-model="form.country"
-                    class="mt-1 block w-full text-sm text-gray-700 rounded-md border border-gray-300 px-3 py-3 focus:border-btn-primary focus:ring-1 focus:ring-btn-primary focus:outline-none"
+                    class="mt-1 block w-full text-sm text-gray-700 rounded-md border border-gray-300 px-3 py-3 focus:border-rurikon-blue focus:ring-1 focus:ring-rurikon-blue focus:outline-none"
                     required
                 />
                 <div v-if="form.errors.country" class="mt-1 text-sm text-red-600">
@@ -110,7 +110,7 @@
                     type="text"
                     id="city"
                     v-model="form.city"
-                    class="mt-1 block w-full text-sm text-gray-700 rounded-md border border-gray-300 px-3 py-3 focus:border-btn-primary focus:ring-1 focus:ring-btn-primary focus:outline-none"
+                    class="mt-1 block w-full text-sm text-gray-700 rounded-md border border-gray-300 px-3 py-3 focus:border-rurikon-blue focus:ring-1 focus:ring-rurikon-blue focus:outline-none"
                     required
                 />
                 <div v-if="form.errors.city" class="mt-1 text-sm text-red-600">
@@ -126,7 +126,7 @@
                     type="text"
                     id="post_code"
                     v-model="form.post_code"
-                    class="mt-1 block w-full text-sm text-gray-700 rounded-md border border-gray-300 px-3 py-3 focus:border-btn-primary focus:ring-1 focus:ring-btn-primary focus:outline-none"
+                    class="mt-1 block w-full text-sm text-gray-700 rounded-md border border-gray-300 px-3 py-3 focus:border-rurikon-blue focus:ring-1 focus:ring-rurikon-blue focus:outline-none"
                     required
                 />
                 <div v-if="form.errors.post_code" class="mt-1 text-sm text-red-600">

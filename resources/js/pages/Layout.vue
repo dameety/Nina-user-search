@@ -15,7 +15,7 @@
             </div>
         </header>
 
-        <div class="bg-nina-secondary pt-20">
+        <div class="bg-ghost-white pt-20">
             <Toaster richColors position="top-right" />
 
             <slot ></slot>
