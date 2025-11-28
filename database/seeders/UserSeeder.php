@@ -14,7 +14,6 @@ class UserSeeder extends Seeder
 {
     use WithoutModelEvents;
 
-
     /**
      * Run the database seeds.
      */
@@ -30,7 +29,6 @@ class UserSeeder extends Seeder
         $chunkSize = 5000;
         $totalUsers = 1000000;
 
-
         User::withoutSyncingToSearch(function () use ($chunkSize, $totalUsers) {
             for ($i = 0; $i < $totalUsers; $i += $chunkSize) {
                 $batchStart = microtime(true);
@@ -40,7 +38,7 @@ class UserSeeder extends Seeder
                 User::insert(
                     User::factory($chunkSize)
                         ->make()
-                        ->map(fn($user) => [
+                        ->map(fn ($user) => [
                             'first_name' => $user->first_name,
                             'last_name' => $user->last_name,
                             'email' => $user->email,
@@ -73,8 +71,8 @@ class UserSeeder extends Seeder
                 $batchTime = round($batchEnd - $batchStart, 2);
                 $progress = min(100, round(($i + $chunkSize) / $totalUsers * 100, 2));
 
-                echo "Batch: {$i} - " . ($i + $chunkSize) .
-                    " | Batch time: {$batchTime}s" .
+                echo "Batch: {$i} - ".($i + $chunkSize).
+                    " | Batch time: {$batchTime}s".
                     " | Progress: {$progress}%\n";
             }
         });

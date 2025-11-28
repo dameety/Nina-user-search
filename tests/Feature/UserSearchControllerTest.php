@@ -7,7 +7,6 @@ use Illuminate\Support\Facades\Artisan;
 
 uses(RefreshDatabase::class);
 
-
 beforeEach(function () {
     config([
         'scout.driver' => 'typesense',
@@ -27,7 +26,6 @@ function createUsersAndReindex(int $count = 1, array $userAttributes = [], array
 
     return $users;
 }
-
 
 it('returns empty response for short queries', function () {
     $this->getJson(route('users.search', ['q' => 'a']))
@@ -57,7 +55,7 @@ it('returns a list of users when available', function () {
         ->assertOk()
         ->assertJsonStructure([
             'data' => [
-                '*' => ['id', 'first_name', 'last_name', 'email']
+                '*' => ['id', 'first_name', 'last_name', 'email'],
             ],
         ]);
 });
@@ -69,7 +67,7 @@ it('includes highlights in the search results', function () {
         ->assertOk()
         ->assertJsonStructure([
             'data' => [
-                '*' => ['highlights']
+                '*' => ['highlights'],
             ],
         ]);
 });
@@ -82,7 +80,7 @@ it('returns facet counts when no filter is applied', function () {
         ->assertOk()
         ->assertJsonStructure([
             'facet_counts' => [
-                '*' => ['field_name', 'counts']
-            ]
+                '*' => ['field_name', 'counts'],
+            ],
         ]);
 });

@@ -193,33 +193,33 @@ return [
                         [
                             'name' => 'first_name',
                             'type' => 'string',
-                            'infix' => true
+                            'infix' => true,
                         ],
                         [
                             'name' => 'last_name',
                             'type' => 'string',
-                            'infix' => true
+                            'infix' => true,
                         ],
                         [
                             'name' => 'email',
                             'type' => 'string',
-                            'infix' => true
+                            'infix' => true,
                         ],
                         [
                             'name' => 'address_country',
                             'type' => 'string',
                             'facet' => true,
-                            'optional' => true
+                            'optional' => true,
                         ],
                         [
                             'name' => 'address_city',
                             'type' => 'string',
-                            'optional' => true
+                            'optional' => true,
                         ],
                         [
                             'name' => 'address_street',
                             'type' => 'string',
-                            'optional' => true
+                            'optional' => true,
                         ],
                         [
                             'name' => 'created_at',
@@ -229,7 +229,7 @@ return [
                     'default_sorting_field' => 'created_at',
                 ],
                 'search-parameters' => [
-                    'query_by' => 'first_name,last_name,email,address_city,address_country,address_street'
+                    'query_by' => 'first_name,last_name,email,address_city,address_country,address_street',
                 ],
             ],
         ],
